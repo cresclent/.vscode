@@ -1128,7 +1128,7 @@
             "    <meta name=\"${2:viewport}\" content=\"width=${3:device-width}, initial-scale=${4:1.0}\">",
             "    <link rel=\"stylesheet\" href=\"${5:style.css}\">",
             "    <script src=\"${6:webApp.js}\" defer></script>",
-            "    <title id=\"head-title\"></title>",
+            "    <title id=\"head-title\">document</title>",
             "    <script>",
             "        document.addEventListener(\"DOMContentLoaded\", () => {",
             "            document.querySelector(\"#head-title\").textContent =",
