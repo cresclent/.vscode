@@ -1134,6 +1134,7 @@
             "            document.querySelector(\"#head-title\").textContent =",
             "                window.location.pathname.split(\"/\").filter(Boolean).slice(-2, -1)[0] ?? \"${7:shit didnt load correctly}\";",
             "        });",
+            "       //just ignore. its existence is simply so i dont have to type the title myself",
             "    </script>",
             "</head>",
             "",
